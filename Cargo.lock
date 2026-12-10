@@ -2181,9 +2181,9 @@ dependencies = [
 
 [[package]]
 name = "mago-allocator"
-version = "1.62.0"
+version = "1.65.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "906ba8c14b843ca92e70532412febae26a7cbe92103e09cd5635404f132e1baa"
+checksum = "c1e57cbbb54b5946765e464bfd181c0921214ac792849d733b7efdc16a9a1540"
 dependencies = [
  "allocator-api2",
  "blink-alloc",
