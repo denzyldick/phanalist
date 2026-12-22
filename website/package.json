@@ -34,7 +34,7 @@
     "marked": "^12.0.2",
     "playwright": "^1.65.0",
     "prettier": "^3.2.5",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "@codemirror/autocomplete": "^6.20.4",
